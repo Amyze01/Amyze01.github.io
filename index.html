@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이인호 | Security Portfolio</title>
+  <meta name="description" content="인프라 보안과 블루팀 관제 시스템을 직접 구축하고 검증하는 이인호의 포트폴리오" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="mobile-bar">
+    <a class="profile-name" href="index.html">이인호 · Portfolio</a>
+    <button class="mobile-menu-btn" type="button" data-menu-open aria-label="메뉴 열기">☰ 메뉴</button>
+  </div>
+  <div class="sidebar-backdrop"></div>
+
+  <div class="app-shell">
+    <!-- Fixed Left Sidebar -->
+    <aside class="sidebar" aria-label="사이드바 내비게이션">
+      <div>
+        <a class="profile-chip" href="index.html">
+          <div class="avatar">IH</div>
+          <div>
+            <div class="profile-name">이인호</div>
+            <div class="profile-role">Infra &amp; Blue Team</div>
+          </div>
+        </a>
+
+        <div class="nav-section-label">Workspace</div>
+        <ul class="side-nav">
+          <li>
+            <a href="index.html" class="active">
+              <span class="nav-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                Overview
+              </span>
+              <span class="nav-num">01</span>
+            </a>
+          </li>
+          <li>
+            <a href="about.html">
+              <span class="nav-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                About Me
+              </span>
+              <span class="nav-num">02</span>
+            </a>
+          </li>
+          <li>
+            <a href="roadmap.html">
+              <span class="nav-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M5 7h7M12 12h7M5 17h7"/></svg>
+                13-Week Quest
+              </span>
+              <span class="nav-num">03</span>
+            </a>
+          </li>
+          <li>
+            <a href="lab.html">
+              <span class="nav-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="8" height="6" rx="1"/><rect x="14" y="14" width="8" height="6" rx="1"/><path d="M10 7h4v10h0"/></svg>
+                Lab Topology
+              </span>
+              <span class="nav-num">04</span>
+            </a>
+          </li>
+          <li>
+            <a href="logs.html">
+              <span class="nav-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+                Debug Logs
+              </span>
+              <span class="nav-num">05</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>W1 · Lab Isolated</span>
+        </div>
+        <div class="sidebar-actions">
+          <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">☾ Dark</button>
+          <a class="icon-btn" href="https://github.com/Amyze01/blue-team-quest" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Bento Workspace -->
+    <main class="main-stage">
+      <div class="bento-grid">
+        <!-- Row 1 Left: Editorial Hero Tile (8 cols) -->
+        <section class="bento-card bento-hero col-8 reveal">
+          <div>
+            <span class="pill pill-indigo">SECURITY PORTFOLIO · @Amyze01</span>
+            <h1 class="hero-headline">
+              직접 공격해 보고,<br />
+              <span class="grad-text">탐지와 대응까지 구현하는</span><br />
+              보안 엔지니어 이인호입니다.
+            </h1>
+            <p class="hero-copy">
+              내 PC 안의 격리된 실습 랩에서 취약한 웹앱을 공격하고, 그 흔적을 수집·탐지·차단하는
+              SIEM·ML·SOAR 보안관제 시스템을 13주 동안 직접 만들며 기록하고 있습니다.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="about.html">자기소개 보기</a>
+            <a class="btn btn-ghost" href="lab.html">실습 랩 구성도</a>
+            <a class="btn btn-ghost" href="https://github.com/Amyze01" target="_blank" rel="noopener">GitHub 프로필 ↗</a>
+          </div>
+        </section>
+
+        <!-- Row 1 Right: Circular Progress Tile (4 cols) -->
+        <section class="bento-card col-4 reveal">
+          <span class="pill pill-mint">BLUE TEAM QUEST</span>
+          <div class="ring-wrap">
+            <svg class="ring-svg" viewBox="0 0 100 100" aria-label="13주 중 1주차 완료">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fg" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="210" />
+              <text x="50" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700" fill="currentColor">1/6</text>
+            </svg>
+            <div>
+              <div style="font-weight: 700; font-size: 1.05rem;">Week 1 완료</div>
+              <div style="font-size: 0.83rem; color: var(--ink-secondary); margin-top: 2px;">실습 랩 &amp; 포트폴리오</div>
+            </div>
+          </div>
+          <p class="card-desc">
+            VirtualBox 7.2 + Vagrant로 명령 한 줄(<code>vagrant up</code>)에 재구축되는 Ubuntu 24.04 격리 랩을 완성했습니다.
+          </p>
+          <div class="chip-list">
+            <span class="chip">13 Weeks</span>
+            <span class="chip">Next: W2 WebApp</span>
+          </div>
+        </section>
+
+        <!-- Row 2 Left: Live Telemetry Widget (5 cols) -->
+        <section class="bento-card col-5 reveal">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <div class="card-title" style="margin-bottom: 0;">실습 랩 격리 상태</div>
+            <span class="pill pill-mint">LIVE</span>
+          </div>
+          <p class="card-desc" style="margin-top: 4px;">외부망 차단 · Host-Only 내부 통신 검증 완료</p>
+
+          <div class="mini-console">
+            <div class="mini-console-bar">
+              <span>HOST-ONLY · UBUNTU 24.04</span>
+              <button class="btn-pause" type="button" data-telemetry-toggle aria-pressed="false">Pause</button>
+            </div>
+            <div class="mini-console-body">
+              <svg viewBox="0 0 340 82" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; margin-bottom: 10px;">
+                <rect x="4" y="14" width="60" height="54" rx="8" fill="#1e1319" stroke="rgba(251,113,133,0.4)" />
+                <text x="34" y="38" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#fb7185">WAN</text>
+                <text x="34" y="53" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#9ca3af">BLOCK</text>
+                <line x1="74" y1="12" x2="74" y2="70" stroke="rgba(251,113,133,0.5)" stroke-dasharray="4 3" />
+
+                <rect x="86" y="14" width="96" height="54" rx="8" fill="#161b26" stroke="rgba(255,255,255,0.16)" />
+                <text x="134" y="37" text-anchor="middle" font-family="JetBrains Mono" font-size="9" font-weight="600" fill="#f3f4f6">attacker</text>
+                <text x="134" y="53" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#818cf8">nmap · curl</text>
+
+                <line x1="184" y1="41" x2="232" y2="41" stroke="#2dd4bf" stroke-width="2" class="packet-flow" />
+                <polygon points="236,41 228,36 228,46" fill="#2dd4bf" />
+
+                <rect x="238" y="14" width="96" height="54" rx="8" fill="#161b26" stroke="rgba(45,212,191,0.4)" />
+                <text x="286" y="37" text-anchor="middle" font-family="JetBrains Mono" font-size="9" font-weight="600" fill="#f3f4f6">target</text>
+                <text x="286" y="53" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#2dd4bf">nginx :80</text>
+              </svg>
+              <div><span style="color:#2dd4bf;">[OK]</span> ping / curl 200 / nmap 80 open</div>
+              <div><span style="color:#818cf8;">[SEC]</span> .env secret split (.gitignore)</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Row 2 Right: Recent Verification Logs (7 cols) -->
+        <section class="bento-card col-7 reveal">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+            <div>
+              <div class="card-title">최근 AI 검증 &amp; 문제 해결 로그</div>
+              <p class="card-desc">AI 답변을 그대로 믿지 않고 직접 테스트해 해결한 기록입니다.</p>
+            </div>
+            <a class="btn btn-ghost" href="logs.html" style="padding: 7px 12px; font-size: 0.8rem;">전체 보기 →</a>
+          </div>
+
+          <div class="log-preview-list">
+            <a class="log-preview-item" href="logs.html">
+              <div>
+                <div class="log-preview-title">#01. Vagrant 부팅 대기(SSH 멈춤)를 GUI 콘솔 직접 확인으로 진단</div>
+                <div class="log-preview-sub">2026-12-11 · 헤드리스 설정의 한계 파악 및 VM 내부 통신 검증</div>
+              </div>
+              <span class="pill pill-rose">W1</span>
+            </a>
+
+            <a class="log-preview-item" href="logs.html">
+              <div>
+                <div class="log-preview-title">#02. already provisioned 로그와 달리 target IP가 누락된 문제 해결</div>
+                <div class="log-preview-sub">2026-12-11 · vagrant reload --provision 및 curl·nmap 재검증</div>
+              </div>
+              <span class="pill pill-rose">W1</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Row 3: 3 Quick-Jump Page Tiles (4 + 4 + 4 cols) -->
+        <a class="bento-card bento-link col-4 reveal" href="about.html">
+          <span class="pill pill-indigo">02 · ABOUT ME</span>
+          <div class="card-title" style="margin-top: 14px;">자기소개 &amp; 핵심 역량</div>
+          <p class="card-desc">보안을 공부하는 방향, 관심 분야, 그리고 "설명할 수 있는 코드만 커밋한다"는 원칙을 소개합니다.</p>
+        </a>
+
+        <a class="bento-card bento-link col-4 reveal" href="roadmap.html">
+          <span class="pill pill-indigo">03 · 13-WEEK QUEST</span>
+          <div class="card-title" style="margin-top: 14px;">13주 보안관제 로드맵</div>
+          <p class="card-desc">취약점 웹앱부터 자체 SIEM, ML 이상 탐지, SOAR 자동 대응까지 세로 타임라인으로 정리했습니다.</p>
+        </a>
+
+        <a class="bento-card bento-link col-4 reveal" href="lab.html">
+          <span class="pill pill-mint">04 · LAB TOPOLOGY</span>
+          <div class="card-title" style="margin-top: 14px;">실습 랩 아키텍처</div>
+          <p class="card-desc">외부망 차단 구조, VirtualBox + Vagrant 선택 이유, 원클릭 재구축 검증 결과를 확인하세요.</p>
+        </a>
+      </div>
+
+      <footer class="stage-footer">
+        <div>© 2026 이인호 (Amyze01) · Security Portfolio</div>
+        <div class="mono">Updated 2026-12-11 · Week 1</div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
